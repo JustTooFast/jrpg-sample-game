@@ -1,0 +1,31 @@
+{
+  "id": "dlg_test_npc_01",
+  "variants": [
+    {
+      "condition": {
+        "lacksFlag": "flag_spoke_to_test_npc"
+      },
+      "lines": [
+        "Hello there.",
+        "This is the first NPC dialogue test.",
+        "Here's the key to that door."
+      ],
+      "results": [
+        {
+          "type": "SetFlag",
+          "flagId": "flag_spoke_to_test_npc"
+        }
+      ]
+    },
+    {
+      "condition": {
+        "hasFlag": "flag_spoke_to_test_npc"
+      },
+      "lines": [
+        "Oh, it's you again.",
+        "I already gave you the key."
+      ],
+      "results": []
+    }
+  ]
+}

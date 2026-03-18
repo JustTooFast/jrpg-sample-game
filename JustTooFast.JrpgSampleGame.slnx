@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="external/JustTooFast.JrpgEngine/src/JrpgEngine/JrpgEngine.csproj" />
+    <Project Path="src/JrpgSampleGame/JrpgSampleGame.csproj" />
+  </Folder>
+</Solution>

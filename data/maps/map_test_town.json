@@ -1,0 +1,115 @@
+{
+  "id": "map_test_town",
+  "visualAssetId": "Maps/map_test_town",
+  "overheadVisualAssetId": "Maps/map_test_town_overhead",
+  "width": 10,
+  "height": 10,
+  "tileSize": 32,
+  "encountersEnabled": false,
+  "blockedTiles": [
+    { "x": 0, "y": 0 },
+    { "x": 1, "y": 0 },
+    { "x": 2, "y": 0 },
+    { "x": 3, "y": 0 },
+    { "x": 4, "y": 0 },
+    { "x": 5, "y": 0 },
+    { "x": 6, "y": 0 },
+    { "x": 7, "y": 0 },
+    { "x": 8, "y": 0 },
+    { "x": 9, "y": 0 },
+
+    { "x": 0, "y": 1 },
+    { "x": 9, "y": 1 },
+
+    { "x": 0, "y": 2 },
+    { "x": 9, "y": 2 },
+
+    { "x": 0, "y": 3 },
+    { "x": 9, "y": 3 },
+
+    { "x": 0, "y": 4 },
+    { "x": 9, "y": 4 },
+
+    { "x": 0, "y": 5 },
+    { "x": 9, "y": 5 },
+
+    { "x": 0, "y": 6 },
+    { "x": 9, "y": 6 },
+
+    { "x": 0, "y": 7 },
+    { "x": 9, "y": 7 },
+
+    { "x": 0, "y": 8 },
+    { "x": 9, "y": 8 },
+
+    { "x": 0, "y": 9 },
+    { "x": 1, "y": 9 },
+    { "x": 2, "y": 9 },
+    { "x": 3, "y": 9 },
+    { "x": 4, "y": 9 },
+    { "x": 5, "y": 9 },
+    { "x": 6, "y": 9 },
+    { "x": 7, "y": 9 },
+    { "x": 8, "y": 9 },
+    { "x": 9, "y": 9 },
+
+    { "x": 5, "y": 5 }
+  ],
+  "spawns": [
+    {
+      "id": "spawn_default",
+      "x": 2,
+      "y": 2,
+      "facing": "Down"
+    },
+    {
+      "id": "spawn_from_house",
+      "x": 7,
+      "y": 2,
+      "facing": "Down"
+    },
+    {
+      "id": "spawn_from_power_room",
+      "x": 2,
+      "y": 7,
+      "facing": "Up"
+    }
+  ],
+  "objects": [
+    {
+      "id": "npc_test_01",
+      "x": 3,
+      "y": 2,
+      "mapObjectDefId": "obj_npc_test",
+      "interactionId": "int_test_npc_01"
+    },
+    {
+      "id": "chest_test_01",
+      "x": 6,
+      "y": 6,
+      "mapObjectDefId": "obj_chest_test",
+      "interactionId": "int_test_chest_01"
+    },
+    {
+      "id": "door_test_01",
+      "x": 4,
+      "y": 4,
+      "mapObjectDefId": "obj_locked_door_test",
+      "interactionId": "int_test_locked_door_01"
+    },
+    {
+      "id": "exit_house_01",
+      "x": 8,
+      "y": 2,
+      "mapObjectDefId": "obj_exit_test",
+      "interactionId": "int_test_exit_to_house_01"
+    },
+    {
+      "id": "exit_power_room_01",
+      "x": 2,
+      "y": 8,
+      "mapObjectDefId": "obj_exit_test",
+      "interactionId": "int_exit_to_power_room_01"
+    }
+  ]
+}
