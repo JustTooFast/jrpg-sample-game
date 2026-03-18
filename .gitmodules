@@ -1,0 +1,3 @@
+[submodule "external/JustTooFast.JrpgEngine"]
+	path = external/JustTooFast.JrpgEngine
+	url = https://github.com/JustTooFast/JustTooFast.JrpgEngine.git
